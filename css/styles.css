@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    background-color: #F5F5F5;
+}
+
+.gallery {
+    list-style: none;
+    padding: 24px 156px;
+    max-width: 1440px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    row-gap: 24px;
+    column-gap: 24px;
+}
+.gallery-item {
+    overflow: hidden;
+    transition: transform 0.25s ease;
+}
+
+.gallery-item:hover {
+    transform: scale(1.025);
+}
+
+.gallery-link {
+    text-decoration: none;
+}
+
+.gallery-image {
+    display: block;
+    object-fit: cover;
+    cursor: zoom-in;
+}
+
+.modal {
+    background-color: rgba(46, 47, 66, 0.8);
+}
